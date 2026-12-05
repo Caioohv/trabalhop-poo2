@@ -2,6 +2,8 @@
 
 Trabalho de POO2: Java Swing + JDBC (PostgreSQL) + padrão Command + `java.util.logging`.
 
+Alunos: Caio Vieira e Victor Franco
+
 ## Requisitos
 - Java 21 e Maven
 - Docker (para o PostgreSQL)
